@@ -1,0 +1,9 @@
+fastapi==0.115.2
+pydantic
+sqlmodel
+uvicorn
+pyodbc
+passlib
+bcrypt
+python-jose
+PyJWT
